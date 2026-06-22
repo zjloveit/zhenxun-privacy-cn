@@ -1,0 +1,509 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0718293A4B5C6D7E8F90D1E /* ComplianceConsentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18293A4B5C6D7E8F90D1E2F /* ComplianceConsentView.swift */; };
+		1EE95B2EDF10FA7C9735E6C2 /* DizhenYujingApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B94A6F545CC44D2B61B48A3A /* DizhenYujingApp.swift */; };
+		1FF95C899D04BC1E74D3CD0A /* WarningAlertView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8CFC9799839078F86DCBB43 /* WarningAlertView.swift */; };
+		293A4B5C6D7E8F90D1E2F30 /* LegalInfoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A4B5C6D7E8F90D1E2F3041 /* LegalInfoView.swift */; };
+		3A684CFED262775CD40A03BA /* WolfxAPIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 12185A42FF9F3FF88315D92C /* WolfxAPIClient.swift */; };
+		4B5C6D7E8F90D1E2F304152 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 5C6D7E8F90D1E2F30415263 /* PrivacyInfo.xcprivacy */; };
+		518A4F30970820F232442858 /* EarthquakeModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 170C4628CED2677284EF9D38 /* EarthquakeModels.swift */; };
+		5F0C253576517A037105A52B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 676556984E9D2DA8E4A63542 /* Assets.xcassets */; };
+		73B0DD379EC60EBAAFD09D4D /* EventListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E23A7C72B0474216C1A0914 /* EventListView.swift */; };
+		7C85360BA2CB3B41D7EA048F /* EarthquakeMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C62C29B70FE5A777F8B4FCCE /* EarthquakeMapView.swift */; };
+		7F32EC2D90B8FA4CA7A15381 /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6EFC01118D1F8AF9AA897870 /* NotificationService.swift */; };
+		89198EE9334CC542EE910C96 /* LocationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 044EBEDFCAC5728DAB4E1866 /* LocationService.swift */; };
+		9B7BB34D2BF16A03480AB22D /* AppViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1283B3D3E4781E73EE0EA92C /* AppViewModel.swift */; };
+		A0C13B4D5E6F708192A3B4C6 /* EEWAlarm.wav in Resources */ = {isa = PBXBuildFile; fileRef = B1D24C5E6F708192A3B4C5D7 /* EEWAlarm.wav */; };
+		A1B2C3D4E5F60718293A4B5C7 /* ComplianceManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2C3D4E5F60718293A4B5C6D8 /* ComplianceManager.swift */; };
+		AF668D045D74396401C8C574 /* WaveArrivalCalculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5077585259F0D50323BE71FA /* WaveArrivalCalculator.swift */; };
+		B1C2D3E4F5A6B7C8D9E0F1A3 /* BannerAdView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0B1C2D3E4F5A6B7C8D9E0F2 /* BannerAdView.swift */; };
+		BF021C831D8804E3FBD193B1 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F009E3008FE02B2BC6D72C5 /* HomeView.swift */; };
+		C3D4E5F60718293A4B5C6D9 /* PrivacyPolicyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4E5F60718293A4B5C6D7EA /* PrivacyPolicyView.swift */; };
+		D01C993DCB0A515A49879B5B /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6953190D858D6DB5C7D09BAA /* SettingsView.swift */; };
+		D56386BA80171B7A94A2D885 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC56B9E9A4D7EAC995B354AE /* ContentView.swift */; };
+		D7427A02EA6409B5CC38DAA5 /* WebSocketService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5DE8EE723AC84F1848FAB74 /* WebSocketService.swift */; };
+		D7E8F9A0B1C2D3E4F5A6B7C9 /* AdConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = C6D7E8F9A0B1C2D3E4F5A6B8 /* AdConfig.swift */; };
+		E1F2A3B4C5D6E7F8091A2B3D6 /* GoogleMobileAds in Frameworks */ = {isa = PBXBuildFile; productRef = D3E4F5A6B7C8D9E0F1A2B3C5 /* GoogleMobileAds */; };
+		E5F60718293A4B5C6D7E8FB /* UserAgreementView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F60718293A4B5C6D7E8F90C /* UserAgreementView.swift */; };
+		F9B02A3C4D5E6F708192A3B5 /* AlertSoundService.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8A91F2B3C4D5E6F708192A4 /* AlertSoundService.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		044EBEDFCAC5728DAB4E1866 /* LocationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationService.swift; sourceTree = "<group>"; };
+		12185A42FF9F3FF88315D92C /* WolfxAPIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WolfxAPIClient.swift; sourceTree = "<group>"; };
+		1283B3D3E4781E73EE0EA92C /* AppViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppViewModel.swift; sourceTree = "<group>"; };
+		170C4628CED2677284EF9D38 /* EarthquakeModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EarthquakeModels.swift; sourceTree = "<group>"; };
+		18293A4B5C6D7E8F90D1E2F /* ComplianceConsentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComplianceConsentView.swift; sourceTree = "<group>"; };
+		3A4B5C6D7E8F90D1E2F3041 /* LegalInfoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LegalInfoView.swift; sourceTree = "<group>"; };
+		3F009E3008FE02B2BC6D72C5 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		4D85C21EA2C9250CAD35E83E /* 地震预警.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "地震预警.entitlements"; sourceTree = "<group>"; };
+		5077585259F0D50323BE71FA /* WaveArrivalCalculator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WaveArrivalCalculator.swift; sourceTree = "<group>"; };
+		53FCCC54FA4ED3C068E69256 /* 地震预警.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "地震预警.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		5C6D7E8F90D1E2F30415263 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		676556984E9D2DA8E4A63542 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		6953190D858D6DB5C7D09BAA /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		6EFC01118D1F8AF9AA897870 /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationService.swift; sourceTree = "<group>"; };
+		9E23A7C72B0474216C1A0914 /* EventListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventListView.swift; sourceTree = "<group>"; };
+		A0B1C2D3E4F5A6B7C8D9E0F2 /* BannerAdView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BannerAdView.swift; sourceTree = "<group>"; };
+		B1D24C5E6F708192A3B4C5D7 /* EEWAlarm.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = EEWAlarm.wav; sourceTree = "<group>"; };
+		B2C3D4E5F60718293A4B5C6D8 /* ComplianceManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComplianceManager.swift; sourceTree = "<group>"; };
+		B5DE8EE723AC84F1848FAB74 /* WebSocketService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebSocketService.swift; sourceTree = "<group>"; };
+		B8CFC9799839078F86DCBB43 /* WarningAlertView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WarningAlertView.swift; sourceTree = "<group>"; };
+		B94A6F545CC44D2B61B48A3A /* DizhenYujingApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DizhenYujingApp.swift; sourceTree = "<group>"; };
+		C62C29B70FE5A777F8B4FCCE /* EarthquakeMapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EarthquakeMapView.swift; sourceTree = "<group>"; };
+		C6D7E8F9A0B1C2D3E4F5A6B8 /* AdConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdConfig.swift; sourceTree = "<group>"; };
+		C75CA5DDB4350B30293E30CC /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		D4E5F60718293A4B5C6D7EA /* PrivacyPolicyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrivacyPolicyView.swift; sourceTree = "<group>"; };
+		E8A91F2B3C4D5E6F708192A4 /* AlertSoundService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlertSoundService.swift; sourceTree = "<group>"; };
+		EC56B9E9A4D7EAC995B354AE /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		F60718293A4B5C6D7E8F90C /* UserAgreementView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserAgreementView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F1A2B3C4D5E6F708192A3B4D7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E1F2A3B4C5D6E7F8091A2B3D6 /* GoogleMobileAds in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		09FCAF7585A8732B8FC8EEBA /* 地震预警 */ = {
+			isa = PBXGroup;
+			children = (
+				4D85C21EA2C9250CAD35E83E /* 地震预警.entitlements */,
+				B94A6F545CC44D2B61B48A3A /* DizhenYujingApp.swift */,
+				3D6FB324ABD99B717145A1AC /* Models */,
+				E2E26E75B12A356B5592C088 /* Resources */,
+				84255A116EC2F4928FCDA79C /* Services */,
+				2527918B0C73C35079744CCD /* ViewModels */,
+				300DAE9DFF3D3506A869D68D /* Views */,
+			);
+			path = "地震预警";
+			sourceTree = "<group>";
+		};
+		1DCD5B2DDCAD6537BDF80F32 = {
+			isa = PBXGroup;
+			children = (
+				09FCAF7585A8732B8FC8EEBA /* 地震预警 */,
+				64FBBE6F587437424C9D7CB1 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		2527918B0C73C35079744CCD /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				1283B3D3E4781E73EE0EA92C /* AppViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		300DAE9DFF3D3506A869D68D /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				6D7E8F90D1E2F3041526374 /* Compliance */,
+				A0B1C2D3E4F5A6B7C8D9E0F2 /* BannerAdView.swift */,
+				EC56B9E9A4D7EAC995B354AE /* ContentView.swift */,
+				C62C29B70FE5A777F8B4FCCE /* EarthquakeMapView.swift */,
+				9E23A7C72B0474216C1A0914 /* EventListView.swift */,
+				3F009E3008FE02B2BC6D72C5 /* HomeView.swift */,
+				6953190D858D6DB5C7D09BAA /* SettingsView.swift */,
+				B8CFC9799839078F86DCBB43 /* WarningAlertView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		3D6FB324ABD99B717145A1AC /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				170C4628CED2677284EF9D38 /* EarthquakeModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		64FBBE6F587437424C9D7CB1 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				53FCCC54FA4ED3C068E69256 /* 地震预警.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		6D7E8F90D1E2F3041526374 /* Compliance */ = {
+			isa = PBXGroup;
+			children = (
+				18293A4B5C6D7E8F90D1E2F /* ComplianceConsentView.swift */,
+				3A4B5C6D7E8F90D1E2F3041 /* LegalInfoView.swift */,
+				D4E5F60718293A4B5C6D7EA /* PrivacyPolicyView.swift */,
+				F60718293A4B5C6D7E8F90C /* UserAgreementView.swift */,
+			);
+			path = Compliance;
+			sourceTree = "<group>";
+		};
+		84255A116EC2F4928FCDA79C /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				B2C3D4E5F60718293A4B5C6D8 /* ComplianceManager.swift */,
+				C6D7E8F9A0B1C2D3E4F5A6B8 /* AdConfig.swift */,
+				E8A91F2B3C4D5E6F708192A4 /* AlertSoundService.swift */,
+				044EBEDFCAC5728DAB4E1866 /* LocationService.swift */,
+				6EFC01118D1F8AF9AA897870 /* NotificationService.swift */,
+				5077585259F0D50323BE71FA /* WaveArrivalCalculator.swift */,
+				B5DE8EE723AC84F1848FAB74 /* WebSocketService.swift */,
+				12185A42FF9F3FF88315D92C /* WolfxAPIClient.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		E2E26E75B12A356B5592C088 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				676556984E9D2DA8E4A63542 /* Assets.xcassets */,
+				B1D24C5E6F708192A3B4C5D7 /* EEWAlarm.wav */,
+				C75CA5DDB4350B30293E30CC /* Info.plist */,
+				5C6D7E8F90D1E2F30415263 /* PrivacyInfo.xcprivacy */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		EB2A18C8D0CCC7006CC1B175 /* 地震预警 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1B4401C1FE06861B04AFE457 /* Build configuration list for PBXNativeTarget "地震预警" */;
+			buildPhases = (
+				A10203D76EE429CA09849311 /* Sources */,
+				F1A2B3C4D5E6F708192A3B4D7 /* Frameworks */,
+				77AB6DB200205A8E56CE7E70 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "地震预警";
+			packageProductDependencies = (
+				D3E4F5A6B7C8D9E0F1A2B3C5 /* GoogleMobileAds */,
+			);
+			productName = "地震预警";
+			productReference = 53FCCC54FA4ED3C068E69256 /* 地震预警.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A8F453E048CA5122D31117E5 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					EB2A18C8D0CCC7006CC1B175 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 2711CB5C527AF98C3743C4A5 /* Build configuration list for PBXProject "地震预警" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 1DCD5B2DDCAD6537BDF80F32;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				C2D3E4F5A6B7C8D9E0F1A2B4 /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 64FBBE6F587437424C9D7CB1 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				EB2A18C8D0CCC7006CC1B175 /* 地震预警 */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		77AB6DB200205A8E56CE7E70 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5F0C253576517A037105A52B /* Assets.xcassets in Resources */,
+				A0C13B4D5E6F708192A3B4C6 /* EEWAlarm.wav in Resources */,
+				4B5C6D7E8F90D1E2F304152 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A10203D76EE429CA09849311 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1B2C3D4E5F60718293A4B5C7 /* ComplianceManager.swift in Sources */,
+				0718293A4B5C6D7E8F90D1E /* ComplianceConsentView.swift in Sources */,
+				293A4B5C6D7E8F90D1E2F30 /* LegalInfoView.swift in Sources */,
+				C3D4E5F60718293A4B5C6D9 /* PrivacyPolicyView.swift in Sources */,
+				E5F60718293A4B5C6D7E8FB /* UserAgreementView.swift in Sources */,
+				D7E8F9A0B1C2D3E4F5A6B7C9 /* AdConfig.swift in Sources */,
+				B1C2D3E4F5A6B7C8D9E0F1A3 /* BannerAdView.swift in Sources */,
+				F9B02A3C4D5E6F708192A3B5 /* AlertSoundService.swift in Sources */,
+				9B7BB34D2BF16A03480AB22D /* AppViewModel.swift in Sources */,
+				D56386BA80171B7A94A2D885 /* ContentView.swift in Sources */,
+				1EE95B2EDF10FA7C9735E6C2 /* DizhenYujingApp.swift in Sources */,
+				7C85360BA2CB3B41D7EA048F /* EarthquakeMapView.swift in Sources */,
+				518A4F30970820F232442858 /* EarthquakeModels.swift in Sources */,
+				73B0DD379EC60EBAAFD09D4D /* EventListView.swift in Sources */,
+				BF021C831D8804E3FBD193B1 /* HomeView.swift in Sources */,
+				89198EE9334CC542EE910C96 /* LocationService.swift in Sources */,
+				7F32EC2D90B8FA4CA7A15381 /* NotificationService.swift in Sources */,
+				D01C993DCB0A515A49879B5B /* SettingsView.swift in Sources */,
+				1FF95C899D04BC1E74D3CD0A /* WarningAlertView.swift in Sources */,
+				AF668D045D74396401C8C574 /* WaveArrivalCalculator.swift in Sources */,
+				D7427A02EA6409B5CC38DAA5 /* WebSocketService.swift in Sources */,
+				3A684CFED262775CD40A03BA /* WolfxAPIClient.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		7B593A1C41CC239CC75654A6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		8738BC0192B82FFEAC8A1BD5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		C6116D093B822BDC00C4DFB3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = "地震预警/地震预警.entitlements";
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				COPY_PHASE_STRIP = YES;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = V77HF8V7Z4;
+				ENABLE_PREVIEWS = NO;
+				INFOPLIST_FILE = "地震预警/Resources/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.dizhenyujing.zhenxun;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		E4165D92DFE38486785CDE9F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = "地震预警/地震预警.entitlements";
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = V77HF8V7Z4;
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = "地震预警/Resources/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.dizhenyujing.zhenxun;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1B4401C1FE06861B04AFE457 /* Build configuration list for PBXNativeTarget "地震预警" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E4165D92DFE38486785CDE9F /* Debug */,
+				C6116D093B822BDC00C4DFB3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		2711CB5C527AF98C3743C4A5 /* Build configuration list for PBXProject "地震预警" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8738BC0192B82FFEAC8A1BD5 /* Debug */,
+				7B593A1C41CC239CC75654A6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		C2D3E4F5A6B7C8D9E0F1A2B4 /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/googleads/swift-package-manager-google-mobile-ads.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 11.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		D3E4F5A6B7C8D9E0F1A2B3C5 /* GoogleMobileAds */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C2D3E4F5A6B7C8D9E0F1A2B4 /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */;
+			productName = GoogleMobileAds;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = A8F453E048CA5122D31117E5 /* Project object */;
+}

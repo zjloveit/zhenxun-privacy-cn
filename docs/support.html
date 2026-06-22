@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>震讯 · 技术支持</title>
+  <meta name="description" content="震讯 iOS 应用技术支持与常见问题" />
+  <style>
+    :root { color-scheme: light dark; --bg: #f5f7fa; --card: #fff; --text: #1a1a1a; --muted: #5c6570; --accent: #e85d04; }
+    @media (prefers-color-scheme: dark) { :root { --bg: #0f1419; --card: #1a2332; --text: #f0f4f8; --muted: #9aa5b1; } }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif; background: var(--bg); color: var(--text); line-height: 1.8; }
+    main { max-width: 720px; margin: 0 auto; padding: 32px 20px 48px; }
+    header { text-align: center; margin-bottom: 28px; }
+    article { background: var(--card); border-radius: 16px; padding: 28px 24px; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+    h2, h3 { border-left: 4px solid var(--accent); padding-left: 10px; }
+    .notice { padding: 14px 16px; border-radius: 10px; background: rgba(232,93,4,.08); margin: 1em 0; }
+    footer { margin-top: 24px; text-align: center; font-size: .85rem; color: var(--muted); }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <main>
+    <header><h1>震讯 技术支持</h1></header>
+    <article>
+      <div class="notice">
+        本应用<strong>不是</strong>政府官方地震预警发布应用。请与官方预警渠道配合使用。
+      </div>
+      <h2>常见问题</h2>
+      <h3>收不到预警通知？</h3>
+      <ul>
+        <li>检查「设置 → 通知 → 震讯」是否已允许通知。</li>
+        <li>开启「实时接收（WebSocket）」可提高接收速度。</li>
+        <li>本应用基于第三方数据，不能替代官方预警。</li>
+      </ul>
+      <h3>定位权限</h3>
+      <p>用于估算距离与到达时间，可在系统设置中随时关闭。</p>
+      <h3>广告</h3>
+      <p>预警全屏界面不展示广告。</p>
+      <h2>联系我们</h2>
+      <ul>
+        <li><strong>App Store</strong>：商品页「开发者」→ 联系开发者</li>
+      </ul>
+    </article>
+    <footer><p><a href="index.html">隐私政策</a> · <a href="user-agreement.html">用户协议</a></p></footer>
+  </main>
+</body>
+</html>
